@@ -144,6 +144,50 @@ const WhatIDo = () => {
               <div className="what-arrow"></div>
             </div>
           </div>
+          <div
+            className="what-content what-noTouch"
+            ref={(el) => setRef(el, 2)}
+          >
+            <div className="what-border1">
+              <svg height="100%">
+                <line
+                  x1="0"
+                  y1="100%"
+                  x2="100%"
+                  y2="100%"
+                  stroke="white"
+                  strokeWidth="2"
+                  strokeDasharray="6,6"
+                />
+              </svg>
+            </div>
+            <div className="what-corner"></div>
+            <div className="what-content-in">
+              <h3>BACKEND &amp; DEVOPS</h3>
+              <h4>Robust Backend &amp; Cloud Orchestration</h4>
+              <p>
+                I design secure and scalable backend architectures, build robust REST APIs, 
+                and manage containerized cloud infrastructures and deployments.
+              </p>
+              <h5>Skillset & tools</h5>
+              <div className="what-content-flex">
+                <div className="what-tags">Java</div>
+                <div className="what-tags">Spring Boot</div>
+                <div className="what-tags">Spring MVC</div>
+                <div className="what-tags">REST API</div>
+                <div className="what-tags">Spring Data JPA</div>
+                <div className="what-tags">Hibernate</div>
+                <div className="what-tags">PostgreSQL</div>
+                <div className="what-tags">Redis</div>
+                <div className="what-tags">Docker</div>
+                <div className="what-tags">Kubernetes</div>
+                <div className="what-tags">Maven</div>
+                <div className="what-tags">Git</div>
+                <div className="what-tags">GitHub</div>
+              </div>
+              <div className="what-arrow"></div>
+            </div>
+          </div>
         </div>
       </div>
     </div>

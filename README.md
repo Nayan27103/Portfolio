@@ -49,14 +49,14 @@ Full-stack developer (MERN) and final-year CSE undergraduate with hands-on exper
 - `@react-three/rapier`
 
 ### Supporting Libraries
-- `react-icons`
-- `react-fast-marquee`
-- `@vercel/analytics`
+-`react-icons`
+-`react-fast-marquee`
+-`@vercel/analytics`
 
 ## Featured Work
 
 - **[ResearchAI](https://github.com/tejasbv46/multi-agent-system)** — Production multi-agent research pipeline (LangGraph, Redis, SQLite, Streamlit) with autonomous query breakdown and web search via Tavily API.
-- **[MovieTake](https://github.com/tejasbv46/movie-review-platform)** — Full-stack MERN movie discovery and review platform with JWT auth and OMDb API integration. [Live](#)
+- **[MovieTake](https://github.com/tejasbv46/movie-review-platform)** — Full-stack MERN movie discovery and review platform with JWT auth and OMDb API integration.
 - **[WearHouse](https://github.com/tejasbv46/mern-clothing)** — Clothing e-commerce platform with Stripe payments, Cloudinary uploads, and an admin dashboard.
 - **Grama-Waste Tracker** — AI-powered Android app (Kotlin, Jetpack Compose, Firebase, Gemini 2.5 Flash) for rural sanitation tracking, built during my internship at MindMatrix.IO.
 
@@ -102,19 +102,19 @@ Full-stack developer (MERN) and final-year CSE undergraduate with hands-on exper
    cd tejas-bv-portfolio
 ```
 
-2. Install dependencies:
+2.Install dependencies:
 
 ```bash
    npm install
 ```
 
-3. Start the local development server:
+3.Start the local development server:
 
 ```bash
    npm run dev
 ```
 
-4. Open the URL shown in the terminal (typically `http://localhost:5173`).
+4.Open the URL shown in the terminal (typically `http://localhost:5173`).
 
 ## Available Scripts
 
@@ -141,13 +141,13 @@ This project uses the standard `gsap` package, including bonus plugins now avail
    npm run build
 ```
 
-2. Validate locally:
+2.Validate locally:
 
 ```bash
    npm run preview
 ```
 
-3. Deploy the generated `dist/` folder (Vercel, Netlify, or Cloudflare Pages).
+3.Deploy the generated `dist/` folder (Vercel, Netlify, or Cloudflare Pages).
 
 ## Credits
 
