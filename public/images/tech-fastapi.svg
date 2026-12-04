@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" width="512" height="512">
+  <rect width="512" height="512" fill="#ffffff"/>
+  <circle cx="256" cy="236" r="88" fill="#009688"/>
+  <path d="M266 174l-54 74h42l-12 50 54-74h-42l12-50z" fill="#ffffff"/>
+  <text x="256" y="366" text-anchor="middle" fill="#009688" font-family="Segoe UI, Arial, sans-serif" font-size="38" font-weight="800">FastAPI</text>
+</svg>

@@ -1,0 +1,103 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 675" width="1200" height="675">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#070b14"/>
+      <stop offset="100%" stop-color="#0d1526"/>
+    </linearGradient>
+    <linearGradient id="accent" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#22d3ee"/>
+      <stop offset="100%" stop-color="#14b8a6"/>
+    </linearGradient>
+  </defs>
+  <rect width="1200" height="675" fill="url(#bg)"/>
+  <circle cx="960" cy="520" r="210" fill="#22d3ee" opacity="0.06"/>
+  <circle cx="240" cy="140" r="190" fill="#14b8a6" opacity="0.06"/>
+
+  <!-- Main IDE/Platform Window -->
+  <rect x="48" y="42" width="1104" height="591" rx="18" fill="#0b1120" stroke="#1e293b" stroke-width="1.5"/>
+  <rect x="48" y="42" width="1104" height="52" rx="18" fill="#0f172a"/>
+  <rect x="48" y="76" width="1104" height="18" fill="#0f172a"/>
+  <line x1="48" y1="94" x2="1152" y2="94" stroke="#1e293b" stroke-width="1"/>
+  <circle cx="80" cy="68" r="6" fill="#ef4444" opacity="0.8"/>
+  <circle cx="102" cy="68" r="6" fill="#f59e0b" opacity="0.8"/>
+  <circle cx="124" cy="68" r="6" fill="#10b981" opacity="0.8"/>
+  <text x="158" y="73" fill="#e2e8f0" font-family="Segoe UI, Inter, sans-serif" font-size="15" font-weight="600">Autonomous QA AI Platform — Playwright + Browser-Use + Local LLMs</text>
+  <rect x="945" y="55" width="180" height="26" rx="13" fill="#0d232e" stroke="#22d3ee" stroke-width="1"/>
+  <circle cx="963" cy="68" r="4" fill="#22d3ee"/>
+  <text x="975" y="72" fill="#67e8f9" font-family="Segoe UI, Inter, sans-serif" font-size="11.5" font-weight="600">MCP Agent Active</text>
+
+  <!-- Left Pane: App Hierarchy -->
+  <rect x="72" y="114" width="270" height="495" rx="12" fill="#111a2e" stroke="#1e293b"/>
+  <text x="92" y="144" fill="#94a3b8" font-family="Segoe UI, Inter, sans-serif" font-size="12" font-weight="700">APP HIERARCHY SCAN</text>
+  <g font-family="Consolas, monospace" font-size="12.5">
+    <text x="92" y="180" fill="#22d3ee">/auth/login [Pre-Auth]</text>
+    <text x="108" y="208" fill="#cbd5e1">├─ form#credentials</text>
+    <text x="108" y="234" fill="#cbd5e1">└─ btn.oauth-sso</text>
+    <text x="92" y="272" fill="#34d399">/dashboard [Post-Auth]</text>
+    <text x="108" y="300" fill="#cbd5e1">├─ nav.sidebar (8 routes)</text>
+    <text x="108" y="326" fill="#cbd5e1">├─ table.orders-grid</text>
+    <text x="108" y="352" fill="#f59e0b">└─ modal.checkout [2 bugs]</text>
+    <text x="92" y="390" fill="#22d3ee">/api/v1/webhooks</text>
+    <text x="108" y="418" fill="#cbd5e1">├─ POST /verify-sig</text>
+    <text x="108" y="444" fill="#cbd5e1">└─ GET /health-check</text>
+  </g>
+  <rect x="92" y="486" width="230" height="100" rx="10" fill="#0f172a" stroke="#1e293b"/>
+  <text x="108" y="514" fill="#94a3b8" font-family="Segoe UI, Inter, sans-serif" font-size="11.5" font-weight="600">LLM ENGINE</text>
+  <text x="108" y="540" fill="#f1f5f9" font-family="Segoe UI, Inter, sans-serif" font-size="13" font-weight="600">Ollama + Groq + MCP</text>
+  <text x="108" y="564" fill="#34d399" font-family="Segoe UI, Inter, sans-serif" font-size="11.5">Celery/Redis Queue: 12 workers</text>
+
+  <!-- Center Pane: Live Playwright Execution -->
+  <rect x="360" y="114" width="470" height="495" rx="12" fill="#111a2e" stroke="#1e293b"/>
+  <text x="382" y="144" fill="#94a3b8" font-family="Segoe UI, Inter, sans-serif" font-size="12" font-weight="700">PLAYWRIGHT &amp; BROWSER-USE EXECUTION</text>
+
+  <!-- Browser Preview Box -->
+  <rect x="382" y="164" width="426" height="220" rx="10" fill="#070b14" stroke="#1e293b"/>
+  <rect x="382" y="164" width="426" height="30" rx="10" fill="#0f172a"/>
+  <text x="398" y="183" fill="#64748b" font-family="Consolas, monospace" font-size="11.5">https://staging.app.io/checkout</text>
+  <rect x="404" y="212" width="180" height="28" rx="6" fill="#111a2e" stroke="#22d3ee" stroke-dasharray="4 3"/>
+  <text x="414" y="230" fill="#67e8f9" font-family="Consolas, monospace" font-size="11">click([data-test="pay"])</text>
+  <rect x="404" y="254" width="382" height="46" rx="8" fill="#1f1218" stroke="#ef4444" stroke-opacity="0.7"/>
+  <text x="420" y="275" fill="#fca5a5" font-family="Segoe UI, Inter, sans-serif" font-size="12" font-weight="600">Contextual Bug Captured: 422 Unhandled Validation</text>
+  <text x="420" y="292" fill="#f87171" font-family="Consolas, monospace" font-size="11">Missing coupon_code null guard in CheckoutForm.tsx</text>
+  <rect x="404" y="314" width="382" height="50" rx="8" fill="#0d232e" stroke="#14b8a6" stroke-opacity="0.5"/>
+  <text x="420" y="336" fill="#5eead4" font-family="Segoe UI, Inter, sans-serif" font-size="12" font-weight="600">Auto-Generated Multi-Layer Test Case #42</text>
+  <text x="420" y="353" fill="#99f6e4" font-family="Consolas, monospace" font-size="11">expect(page.getByRole('alert')).toBeVisible()</text>
+
+  <!-- Terminal Log -->
+  <rect x="382" y="402" width="426" height="184" rx="10" fill="#070b14" stroke="#1e293b"/>
+  <g font-family="Consolas, monospace" font-size="12">
+    <text x="398" y="430" fill="#34d399">[PASS] Auth flow &amp; JWT refresh verified (412ms)</text>
+    <text x="398" y="456" fill="#34d399">[PASS] Dashboard hierarchy mapped (18 nodes)</text>
+    <text x="398" y="482" fill="#22d3ee">[AI]   Generated 24 functional &amp; edge-case specs</text>
+    <text x="398" y="508" fill="#ef4444">[BUG]  Captured DOM snapshot + console trace #42</text>
+    <text x="398" y="534" fill="#67e8f9">[HTML] Visual analysis report rendered → report.html</text>
+    <text x="398" y="562" fill="#64748b">Waiting for next Celery task...</text>
+  </g>
+
+  <!-- Right Pane: Visual Report Metrics -->
+  <rect x="848" y="114" width="280" height="495" rx="12" fill="#111a2e" stroke="#1e293b"/>
+  <text x="870" y="144" fill="#94a3b8" font-family="Segoe UI, Inter, sans-serif" font-size="12" font-weight="700">HTML VISUAL REPORT</text>
+
+  <!-- Donut Ring -->
+  <circle cx="988" cy="242" r="64" fill="none" stroke="#1e293b" stroke-width="14"/>
+  <circle cx="988" cy="242" r="64" fill="none" stroke="url(#accent)" stroke-width="14" stroke-dasharray="365 402" stroke-linecap="round" transform="rotate(-90 988 242)"/>
+  <text x="988" y="238" text-anchor="middle" fill="#f8fafc" font-family="Segoe UI, Inter, sans-serif" font-size="26" font-weight="700">91.7%</text>
+  <text x="988" y="259" text-anchor="middle" fill="#94a3b8" font-family="Segoe UI, Inter, sans-serif" font-size="11.5">Tests Passed</text>
+
+  <g font-family="Segoe UI, Inter, sans-serif">
+    <rect x="870" y="336" width="236" height="56" rx="10" fill="#0f172a" stroke="#1e293b"/>
+    <text x="886" y="360" fill="#cbd5e1" font-size="12">Functional Suites</text>
+    <text x="886" y="380" fill="#34d399" font-size="15" font-weight="700">22 / 24 Passed</text>
+
+    <rect x="870" y="406" width="236" height="56" rx="10" fill="#0f172a" stroke="#1e293b"/>
+    <text x="886" y="430" fill="#cbd5e1" font-size="12">Contextual Bugs Found</text>
+    <text x="886" y="450" fill="#f59e0b" font-size="15" font-weight="700">2 High-Priority</text>
+
+    <rect x="870" y="476" width="236" height="56" rx="10" fill="#0f172a" stroke="#1e293b"/>
+    <text x="886" y="500" fill="#cbd5e1" font-size="12">Avg Execution Time</text>
+    <text x="886" y="520" fill="#22d3ee" font-size="15" font-weight="700">1.4s / scenario</text>
+
+    <rect x="870" y="548" width="236" height="40" rx="8" fill="#0d232e" stroke="#14b8a6" stroke-opacity="0.5"/>
+    <text x="888" y="573" fill="#5eead4" font-size="12" font-weight="600">Python • Playwright • Celery</text>
+  </g>
+</svg>

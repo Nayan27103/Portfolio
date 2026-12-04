@@ -3,34 +3,30 @@ import "./styles/Work.css";
 import WorkImage from "./WorkImage";
 import { MdArrowBack, MdArrowForward } from "react-icons/md";
 
-const projects = [
+const projects: {
+  title: string;
+  category: string;
+  tools: string;
+  image: string;
+  link?: string;
+}[] = [
   {
-    title: "ResearchAI",
-    category: "Multi-Agent Research System",
-    tools: "Python, LangGraph, OpenAI, Tavily, Redis, SQLite, Streamlit, Docker",
-    image: "/images/researchai.png",
-    link: "https://github.com/tejasbv46/multi-agent-system",
+    title: "Profit Tracker",
+    category: "Vendor Profit Analytics & E-Commerce Integration",
+    tools: "Python, Django REST Framework, Amazon SP-API, MySQL, Data Analytics",
+    image: "/images/profit-tracker.svg",
   },
   {
-    title: "MovieTake",
-    category: "MERN Movie Review Platform",
-    tools: "MongoDB, Express.js, React.js, Vite, Node.js, JWT, OMDb API",
-    image: "/images/movietake.png",
-    link: "https://github.com/tejasbv46/movie-review-platform",
+    title: "Autonomous QA AI Platform",
+    category: "AI-Powered End-to-End Testing & Visual Reporting",
+    tools: "Python, Playwright, Browser-Use, Celery, Redis, Ollama, Groq, MCP",
+    image: "/images/autonomous-qa.svg",
   },
   {
-    title: "WearHouse",
-    category: "Full-Stack Clothing E-Commerce",
-    tools: "MongoDB, Express.js, React.js, Node.js, Stripe, Cloudinary, Tailwind CSS",
-    image: "/images/wearhouse.png",
-    link: "https://github.com/tejasbv46/mern-clothing",
-  },
-  {
-    title: "Grama-Waste Tracker",
-    category: "AI-Powered Android App",
-    tools: "Kotlin, Jetpack Compose, Firebase, Google Maps SDK, Gemini 2.5 Flash",
-    image: "/images/gramawaste.png",
-    link: "https://github.com/tejasbv46/grama-waste-tracker",
+    title: "Smart Krashi",
+    category: "Smart Agriculture Management System",
+    tools: "Python, Django REST Framework, SQLite, Workflow Automation",
+    image: "/images/smart-krashi.svg",
   },
 ];
 

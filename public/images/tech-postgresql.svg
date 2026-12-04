@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" width="512" height="512">
+  <rect width="512" height="512" fill="#ffffff"/>
+  <rect x="126" y="166" width="260" height="180" rx="32" fill="#336791"/>
+  <text x="256" y="266" text-anchor="middle" fill="#ffffff" font-family="Segoe UI, Arial, sans-serif" font-size="38" font-weight="800">PostgreSQL</text>
+</svg>

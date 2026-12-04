@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" width="512" height="512">
+  <rect width="512" height="512" fill="#ffffff"/>
+  <rect x="126" y="166" width="260" height="180" rx="32" fill="#EA4B71"/>
+  <text x="256" y="254" text-anchor="middle" fill="#ffffff" font-family="Segoe UI, Arial, sans-serif" font-size="56" font-weight="800">n8n</text>
+  <text x="256" y="294" text-anchor="middle" fill="#ffe4e6" font-family="Segoe UI, Arial, sans-serif" font-size="22" font-weight="700">Make • Zapier</text>
+</svg>

@@ -15,46 +15,51 @@ const Career = () => {
           <div className="career-info-box">
             <div className="career-info-in">
               <div className="career-role">
-                <h4>Android Development Intern</h4>
-                <h5>MindMatrix.IO (CL Infotech Pvt. Ltd.), Bengaluru</h5>
+                <h4>Software Developer</h4>
+                <h5>SoftStandard Solutions, Hyderabad (Onsite)</h5>
               </div>
-              <h3>2026</h3>
+              <h3>2026–Now</h3>
             </div>
             <p>
-              Feb 2026 – May 2026. Built Grama-Waste Tracker, an AI-powered
-              Android app for rural sanitation with real-time GPS tracking
-              via Google Maps API, Firebase Realtime Database, and Google
-              Gemini 2.5 Flash for smart waste-management guidance.
-              Implemented a bilingual (English/Kannada) UI, FCM push alerts,
-              and offline-first sync using Kotlin, Jetpack Compose, and MVVM
-              architecture.
+              May 2026 – Present. Architecting production-grade Python &amp;
+              Django web applications with embedded Generative AI and LLM
+              components. Co-leading engineering for Leelu AI and Oppora AI
+              (chatbot modules, prompt engineering sequences, automated CRM
+              lifecycles), exposing scalable REST APIs, and implementing
+              distributed async task processing with Celery and Redis.
             </p>
           </div>
           <div className="career-info-box">
             <div className="career-info-in">
               <div className="career-role">
-                <h4>B.Tech, Computer Science Engineering</h4>
-                <h5>Sri Venkateshwara College of Engineering, Bengaluru</h5>
+                <h4>Software Developer</h4>
+                <h5>Digiprima Technology, Indore (Onsite)</h5>
               </div>
-              <h3>2022–26</h3>
+              <h3>2025–26</h3>
             </div>
             <p>
-              CGPA: 7.19. Final-year focus on full-stack MERN development,
-              alongside coursework and self-driven projects spanning
-              multi-agent AI systems, REST APIs, and Android development.
+              June 2025 – April 2026. Architected intelligent automation
+              workflows via n8n and Make.com, reducing manual administrative
+              data pipelines by 40%. Deployed OpenAI GPT chatbots sustaining
+              1,000+ daily interactions, built Playwright and Selenium test
+              pipelines for continuous deployment, and optimized MySQL schemas
+              for peak concurrency.
             </p>
           </div>
           <div className="career-info-box">
             <div className="career-info-in">
               <div className="career-role">
-                <h4>Pre-University</h4>
-                <h5>Sri Chaitanya PU College, Bengaluru</h5>
+                <h4>B.Tech, CSE (Artificial Intelligence)</h4>
+                <h5>Medi-Caps University, Indore, MP</h5>
               </div>
-              <h3>2020–22</h3>
+              <h3>2021–25</h3>
             </div>
             <p>
-              Percentage: 70.01%. Completed pre-university education before
-              starting my B.Tech in Computer Science Engineering.
+              CGPA: 8.31 / 10.0. Solved 200+ complex DSA challenges, served as
+              University Class Representative and science club AI/ML workshop
+              coordinator, and earned certifications in AWS Cloud Foundations,
+              Microsoft GenAI &amp; ML Fundamentals, and Cisco Cybersecurity
+              Essentials.
             </p>
           </div>
         </div>

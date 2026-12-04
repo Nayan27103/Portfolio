@@ -57,7 +57,7 @@ const SocialIcons = () => {
       <div className="social-icons" data-cursor="icons" id="social">
         <span>
           <a
-            href="https://github.com/tejasbv46"
+            href="https://github.com/Nayan2713"
             target="_blank"
             rel="noreferrer"
           >
@@ -66,7 +66,7 @@ const SocialIcons = () => {
         </span>
         <span>
           <a
-            href="https://www.linkedin.com/in/tejas-bv-7b06b1310"
+            href="https://www.linkedin.com/in/nayan-patel-38803621b/"
             target="_blank"
             rel="noreferrer"
           >
@@ -76,7 +76,7 @@ const SocialIcons = () => {
       </div>
       <a
         className="resume-button"
-        href="/Tejas_BV_Resume.pdf"
+        href="/Nayan_Patel_Resume.pdf"
         target="_blank"
         rel="noreferrer"
       >

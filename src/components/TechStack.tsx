@@ -13,10 +13,17 @@ import {
 
 const textureLoader = new THREE.TextureLoader();
 const imageUrls = [
+  "/images/tech-python.svg",
+  "/images/tech-django.svg",
+  "/images/tech-fastapi.svg",
+  "/images/tech-openai.svg",
+  "/images/tech-langchain.svg",
+  "/images/tech-playwright.svg",
+  "/images/tech-redis.svg",
+  "/images/tech-postgresql.svg",
+  "/images/tech-aws.svg",
+  "/images/tech-n8n.svg",
   "/images/react2.webp",
-  "/images/next2.webp",
-  "/images/node2.webp",
-  "/images/express.webp",
   "/images/mongo.webp",
   "/images/mysql.webp",
   "/images/typescript.webp",
@@ -193,7 +200,7 @@ const TechStack = () => {
             <SphereGeo
               key={i}
               {...props}
-              material={materials[Math.floor(Math.random() * materials.length)]}
+              material={materials[i % materials.length]}
               isActive={isActive}
             />
           ))}

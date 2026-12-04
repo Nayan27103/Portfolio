@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" width="512" height="512">
+  <rect width="512" height="512" fill="#ffffff"/>
+  <rect x="126" y="166" width="260" height="180" rx="32" fill="#DC382D"/>
+  <text x="256" y="252" text-anchor="middle" fill="#ffffff" font-family="Segoe UI, Arial, sans-serif" font-size="52" font-weight="800">Redis</text>
+  <text x="256" y="294" text-anchor="middle" fill="#fee2e2" font-family="Segoe UI, Arial, sans-serif" font-size="22" font-weight="700">&amp; Celery</text>
+</svg>

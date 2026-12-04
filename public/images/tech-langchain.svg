@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" width="512" height="512">
+  <rect width="512" height="512" fill="#ffffff"/>
+  <rect x="126" y="166" width="260" height="180" rx="32" fill="#1C3C3C"/>
+  <text x="256" y="250" text-anchor="middle" fill="#22d3ee" font-family="Segoe UI, Arial, sans-serif" font-size="38" font-weight="800">LangChain</text>
+  <text x="256" y="292" text-anchor="middle" fill="#ffffff" font-family="Segoe UI, Arial, sans-serif" font-size="22" font-weight="600">Agents &amp; MCP</text>
+</svg>

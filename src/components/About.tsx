@@ -6,15 +6,14 @@ const About = () => {
       <div className="about-me">
         <h3 className="title">About Me</h3>
         <p className="para">
-          full-stack developer working primarily in the MERN stack. I enjoy
-          building production-grade web applications and AI-integrated
-          systems  from REST APIs and React frontends to multi-agent
-          pipelines powered by LangGraph. I've also explored Android
-          development, building an AI-powered app for rural sanitation
-          tracking during my internship at MindMatrix.IO. I like taking
-          ideas from concept to shipped product, whether that's a full-stack
-          e-commerce platform or a research agent that searches the web and
-          writes its own reports.
+          Full Stack Software Engineer and AI Automation Specialist with
+          extensive experience developing AI-powered production platforms,
+          scalable backend services, and robust end-to-end testing frameworks.
+          Expert in Python, Django, REST APIs, and Large Language Model (LLM)
+          integrations, alongside Playwright and Selenium QA automation. Proven
+          track record building complex agentic workflows, orchestrating data
+          pipelines, optimizing enterprise databases, and engineering autonomous
+          software quality ecosystems.
         </p>
       </div>
     </div>

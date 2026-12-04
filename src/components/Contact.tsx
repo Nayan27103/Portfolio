@@ -13,25 +13,22 @@ const Contact = () => {
             <h4>Connect</h4>
             <p>
               <a
-                href="https://www.linkedin.com/in/tejas-bv-7b06b1310"
-                target="_blank"
-                rel="noreferrer"
+                href="mailto:nayan27103@gmail.com"
                 data-cursor="disable"
               >
-                LinkedIn — tejas-bv
+                nayan27103@gmail.com
+              </a>
+            </p>
+            <p>
+              <a
+                href="tel:+919165814637"
+                data-cursor="disable"
+              >
+                +91-9165814637
               </a>
             </p>
 
-            <h4>Education</h4>
 
-            <p>
-              B.Tech, Computer Science Engineering, Sri Venkateshwara College
-              of Engineering, Bengaluru — 2022–2026
-            </p>
-
-            <p>
-              Pre-University, Sri Chaitanya PU College, Bengaluru — 2020–2022
-            </p>
           </div>
 
           {/* Social Links */}
@@ -39,7 +36,7 @@ const Contact = () => {
             <h4>Social</h4>
 
             <a
-              href="https://github.com/tejasbv46"
+              href="https://github.com/Nayan2713"
               target="_blank"
               rel="noreferrer"
               data-cursor="disable"
@@ -49,7 +46,7 @@ const Contact = () => {
             </a>
 
             <a
-              href="https://www.linkedin.com/in/tejas-bv-7b06b1310"
+              href="https://www.linkedin.com/in/nayan-patel-38803621b/"
               target="_blank"
               rel="noreferrer"
               data-cursor="disable"
@@ -59,7 +56,7 @@ const Contact = () => {
             </a>
 
             <a
-              href="mailto:tejasbv46@gmail.com"
+              href="mailto:nayan27103@gmail.com"
               data-cursor="disable"
               className="contact-social"
             >
@@ -69,14 +66,9 @@ const Contact = () => {
 
           {/* Footer */}
           <div className="contact-box">
-            <h2>
-              Designed and Developed <br />
-              by <span>Tejas BV</span>
-            </h2>
 
-            <h5>
-              <MdCopyright /> 2026
-            </h5>
+
+
           </div>
         </div>
       </div>
